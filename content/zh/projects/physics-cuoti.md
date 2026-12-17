@@ -14,9 +14,9 @@ ShowToc: true
 - 输出两份文档：纯题目、解析
 - 支持初中任意学科
 
-{{< figure src="/images/cuoti/01-output.png" caption="产出：桌面上的两份文档，一份纯题目、一份解析" align="center" >}}
+{{< figure src="/images/cuoti/01-output.png" caption="产出：桌面上的两份文档，一份纯题目、一份解析" >}}
 
-{{< figure src="/images/cuoti/02-contact.png" caption="总览图：一次核对全部裁剪结果" align="center" >}}
+{{< figure src="/images/cuoti/02-contact.png" caption="总览图：一次核对全部裁剪结果" >}}
 
 ## 技术架构
 
@@ -179,7 +179,7 @@ OCR 对表格线框内的文字识别率很差，经常整块漏掉或者串行�
 
 这类内容不能依赖 OCR，得裁一张高分辨率的局部图，人工读数。
 
-{{< figure src="/images/cuoti/03-table.png" caption="表格题：高分辨率局部裁剪，人工确认数字" align="center" >}}
+{{< figure src="/images/cuoti/03-table.png" caption="表格题：高分辨率局部裁剪，人工确认数字" >}}
 
 ## 测试与部署
 

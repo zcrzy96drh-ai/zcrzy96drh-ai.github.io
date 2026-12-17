@@ -56,7 +56,7 @@ ShowToc: true
 
 另一个容易忽略的实现细节是场景起点必须**对齐帧边界**（累计 `durFrames / 30`），音频亦按同一帧边界铺设。据此，场景级音画偏移恒为 0 帧；对交付文件音轨与配音母版做全局互相关，实测偏移 **+0.0 ms**。
 
-{{< figure src="/images/message-journey/frame-01-hook.jpg" caption="片头：标题在手机后方升起，首条字幕同时出现" align="center" >}}
+{{< figure src="/images/message-journey/frame-01-hook.jpg" caption="片头：标题在手机后方升起，首条字幕同时出现" >}}
 
 ## 4. 配音：从朗读式合成到口语化表达
 
@@ -127,7 +127,7 @@ if ch == 2:
 
 实现中遇到的问题：下划线会被下方说明文字遮挡，通过为标记容器增加下边距解决；圈选组件置于 flex 布局时会撑开行高，需在外层包裹 `inline-block`。
 
-{{< figure src="/images/message-journey/frame-02-wireless.jpg" caption="手绘式圈选：5G 空口的 1 毫秒，两层椭圆偏移数度以接近手绘效果" align="center" >}}
+{{< figure src="/images/message-journey/frame-02-wireless.jpg" caption="手绘式圈选：5G 空口的 1 毫秒，两层椭圆偏移数度以接近手绘效果" >}}
 
 ## 7. 三个片尾版本：正片仅渲染一次
 
@@ -147,11 +147,11 @@ ffmpeg -f concat -safe 0 -i listA.txt -i mix.wav \
 
 拼接质量以 PSNR 验证：三个版本在 100 秒处**逐像素相同**（PSNR = inf），在 171 秒处 PSNR 为 24.1 dB，差异仅存在于落款文字，由此确认三版差异仅位于片尾。
 
-{{< figure src="/images/message-journey/credits-A.jpg" caption="A 版落款：版权归属 是天才威🅥，页面不出现任何平台名称" align="center" >}}
+{{< figure src="/images/message-journey/credits-A.jpg" caption="A 版落款：版权归属 是天才威🅥，页面不出现任何平台名称" >}}
 
 ## 8. 验收：将主观判断量化为指标
 
-{{< figure src="/images/message-journey/frame-04-latency.jpg" caption="该页包含三层信息：理论下界 46 ms、经验区间 150–250 ms、本机实测 43 ms / 13 跳" align="center" >}}
+{{< figure src="/images/message-journey/frame-04-latency.jpg" caption="该页包含三层信息：理论下界 46 ms、经验区间 150–250 ms、本机实测 43 ms / 13 跳" >}}
 
 | 项目 | 结果 |
 |---|---|
@@ -172,13 +172,13 @@ ffmpeg -f concat -safe 0 -i listA.txt -i mix.wav \
 
 {{< video bilibili="BV16BHN6MEym" embed="1" >}}
 
-{{< figure src="/images/message-journey/frame-03-cable.jpg" caption="海底光缆剖面：600+ 条系统、约 150 万公里（TeleGeography 2026）" align="center" >}}
+{{< figure src="/images/message-journey/frame-03-cable.jpg" caption="海底光缆剖面：600+ 条系统、约 150 万公里（TeleGeography 2026）" >}}
 
-{{< figure src="/images/message-journey/frame-05-close.jpg" caption="片尾：一个被光纤连接起来的世界" align="center" >}}
+{{< figure src="/images/message-journey/frame-05-close.jpg" caption="片尾：一个被光纤连接起来的世界" >}}
 
 封面按平台分别排版，而非由同一张图裁切：
 
-{{< figure src="/images/message-journey/covers-3up.jpg" caption="16:9 / 4:3 / 3:4 三版封面" align="center" >}}
+{{< figure src="/images/message-journey/covers-3up.jpg" caption="16:9 / 4:3 / 3:4 三版封面" >}}
 
 三个版本分别对应三个发布账号：抖音「是天才威🅥」、视频号「叫我胡巴胡巴」、B 站「big胃袋」。差异仅在于片尾落款，详见第 7 节。
 

@@ -13,9 +13,9 @@ ShowToc: true
 - 云端授权服务：试用登记、激活、解绑、用量上报、版本下发
 - 副本状态机：试用 / 已激活 / 被锁死，换机走人工审批
 
-{{< figure src="/images/packaging/01-build-center.png" caption="打包中心：配置客户要的功能、生成交付包" align="center" >}}
+{{< figure src="/images/packaging/01-build-center.png" caption="打包中心：配置客户要的功能、生成交付包" >}}
 
-{{< figure src="/images/packaging/02-usage-doc.png" caption="随包的使用说明：安装、首次启动、模型配置三段" align="center" >}}
+{{< figure src="/images/packaging/02-usage-doc.png" caption="随包的使用说明：安装、首次启动、模型配置三段" >}}
 
 ## 技术架构
 

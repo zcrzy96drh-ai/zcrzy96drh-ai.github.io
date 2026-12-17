@@ -6,6 +6,8 @@ summary: "开源不是把代码推上去。要拆掉所有品牌假设、删掉�
 ShowToc: true
 ---
 
+> **项目地址**：[github.com/zcrzy96drh-ai/weidai-roundtable](https://github.com/zcrzy96drh-ai/weidai-roundtable)
+
 ## 核心功能与演示
 
 - **群聊讨论**：成员依次发言，主持人判断谁该接、什么时候收尾
@@ -25,7 +27,7 @@ cp .env.example .env          # 填入你的模型配置
 python3 server.py             # http://127.0.0.1:8899
 ```
 
-{{< figure src="/images/roundtable/02-chat.png" caption="跑起来之后的一场讨论" align="center" >}}
+{{< figure src="/images/roundtable/02-chat.png" caption="跑起来之后的一场讨论" >}}
 
 ## 技术架构
 

@@ -56,7 +56,7 @@ Every later stage reads that file: caption timing, data-card entrances, mark dra
 
 A second implementation detail is that scene starts must be **aligned to frame boundaries** (cumulative `durFrames / 30`), and the audio is laid out on those same boundaries. Scene-level A/V offset is therefore exactly zero frames; cross-correlating the delivered audio against the voice master gives a measured offset of **+0.0 ms**.
 
-{{< figure src="/images/message-journey/frame-01-hook.jpg" caption="Opening: the title rises behind the phone as the first caption appears" align="center" >}}
+{{< figure src="/images/message-journey/frame-01-hook.jpg" caption="Opening: the title rises behind the phone as the first caption appears" >}}
 
 ## 4. Voice-over: From Read-aloud Synthesis to Conversational Delivery
 
@@ -127,7 +127,7 @@ Two hard constraints apply:
 
 Two issues arose during implementation: underlines were being obscured by the explanatory text below, resolved by adding bottom margin to the marker container; and the circle component expanded row height when placed in a flex layout, requiring an `inline-block` wrapper.
 
-{{< figure src="/images/message-journey/frame-02-wireless.jpg" caption="Hand-drawn circle around the 1 ms 5G air-interface target; the two ellipses are offset by a few degrees" align="center" >}}
+{{< figure src="/images/message-journey/frame-02-wireless.jpg" caption="Hand-drawn circle around the 1 ms 5G air-interface target; the two ellipses are offset by a few degrees" >}}
 
 ## 7. Three End Cards, One Master Render
 
@@ -147,11 +147,11 @@ ffmpeg -f concat -safe 0 -i listA.txt -i mix.wav \
 
 Join quality is verified by PSNR: the three versions are **pixel-identical at t=100 s** (PSNR = inf) and differ at t=171 s with PSNR 24.1 dB, a difference confined to the end-card text. This confirms that the three versions differ only in the closing page.
 
-{{< figure src="/images/message-journey/credits-A.jpg" caption="Version A end card: copyright belongs to 是天才威🅥, with no platform names on the page" align="center" >}}
+{{< figure src="/images/message-journey/credits-A.jpg" caption="Version A end card: copyright belongs to 是天才威🅥, with no platform names on the page" >}}
 
 ## 8. Acceptance: Turning Judgement into Metrics
 
-{{< figure src="/images/message-journey/frame-04-latency.jpg" caption="Three layers on one page: 46 ms theoretical floor, 150–250 ms empirical range, and 43 ms / 13 hops measured locally" align="center" >}}
+{{< figure src="/images/message-journey/frame-04-latency.jpg" caption="Three layers on one page: 46 ms theoretical floor, 150–250 ms empirical range, and 43 ms / 13 hops measured locally" >}}
 
 | Item | Result |
 |---|---|
@@ -172,13 +172,13 @@ Specification: **3840×2160 / 30fps / 2:54 / 5,223 frames**. Picture, animation,
 
 {{< video bilibili="BV16BHN6MEym" embed="1" >}}
 
-{{< figure src="/images/message-journey/frame-03-cable.jpg" caption="Submarine cable cross-section: 600+ systems, ~1.5 million km (TeleGeography 2026)" align="center" >}}
+{{< figure src="/images/message-journey/frame-03-cable.jpg" caption="Submarine cable cross-section: 600+ systems, ~1.5 million km (TeleGeography 2026)" >}}
 
-{{< figure src="/images/message-journey/frame-05-close.jpg" caption="Closing: a world connected by fibre" align="center" >}}
+{{< figure src="/images/message-journey/frame-05-close.jpg" caption="Closing: a world connected by fibre" >}}
 
 The covers were laid out separately per platform rather than cropped from a single master:
 
-{{< figure src="/images/message-journey/covers-3up.jpg" caption="16:9 / 4:3 / 3:4 cover layouts" align="center" >}}
+{{< figure src="/images/message-journey/covers-3up.jpg" caption="16:9 / 4:3 / 3:4 cover layouts" >}}
 
 The three versions correspond to three publishing accounts — 抖音「是天才威🅥」, 视频号「叫我胡巴胡巴」 and Bilibili「big胃袋」 — and differ only in the end card, as described in section 7.
 

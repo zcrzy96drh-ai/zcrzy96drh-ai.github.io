@@ -59,7 +59,7 @@ Next speaker: user_proxy
 
 > 「【结论】本轮为成员自我介绍，各方定位高度趋同，均以通用问题分析与推理为核心能力，差异主要体现在处理风格与侧重环节。」
 
-{{< figure src="/images/multi-agent-article/01-chat.png" caption="六个模型同场讨论「每人介绍一下自己」" align="center" >}}
+{{< figure src="/images/multi-agent-article/01-chat.png" caption="六个模型同场讨论「每人介绍一下自己」" >}}
 
 ## 二
 
@@ -83,7 +83,7 @@ Next speaker: user_proxy
 
 自我介绍到此为止，群聊收工。它说完自己是谁，顺手把天聊完了。主持人认了这四个字，讨论当场终止。
 
-{{< figure src="/images/multi-agent-article/02-api-check.png" caption="API 连通性检测：6 个模型里 3 个失败" align="center" >}}
+{{< figure src="/images/multi-agent-article/02-api-check.png" caption="API 连通性检测：6 个模型里 3 个失败" >}}
 
 ## 三
 
@@ -108,7 +108,7 @@ hunyuan    ❌ 401  → API Key 不正确（腾讯返回 "incorrect API key"）
 
 没有一行是代码的问题。端点过期、权限没开、路径不认、密钥无效，毛病全在各家接口自己身上。这张表之后，平台给每家模型留好了单独的接口配置入口，谁家出问题修谁家。
 
-{{< figure src="/images/multi-agent-article/03-add-model.png" caption="新增模型：每家一套独立配置" align="center" >}}
+{{< figure src="/images/multi-agent-article/03-add-model.png" caption="新增模型：每家一套独立配置" >}}
 
 **什么时候收尾。** 【讨论结束】这四个字，提示词里早就写了，也教过主持人怎么用。有个晚上我盯着日志看，发现它根本没被检查过：主持人说出这四个字，轮转函数充耳不闻，接着点名下一位。那天记录里的结论很短：
 

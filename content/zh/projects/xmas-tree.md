@@ -1,6 +1,6 @@
 ---
 title: "一棵由光点构成的树：圣诞树 App 开发记录"
-date: "2026-11-25"
+date: "2026-12-18"
 draft: false
 summary: "十二月的每一天亮一盏灯，圣诞当天粒子重组为一句祝福。用 Metal 从零写一棵会自己长大的树——参数化生成、弹簧物理、非谐分音，还有被裁了三次的树底。"
 ShowToc: true
@@ -15,9 +15,9 @@ ShowToc: true
 - 通知提醒
 - 无障碍：VoiceOver 合成朗读、减弱动态效果适配
 
-{{< figure src="/images/xmas/02-christmas.png" caption="圣诞当天：粒子重组为 Merry Christmas" align="center" >}}
+{{< figure src="/images/xmas/02-christmas.webp" caption="圣诞当天：粒子重组为 Merry Christmas" >}}
 
-{{< figure src="/images/xmas/03-settings.png" caption="设置面板：音乐开关、通知开关、重看动画" align="center" >}}
+{{< figure src="/images/xmas/03-settings.webp" caption="设置面板：音乐开关、通知开关、重看动画" >}}
 
 ## 技术架构
 
@@ -60,7 +60,7 @@ XmasTree/
 
 树好不好看，参数调起来很快——但编译一次要几十秒。样机让我能在一个浏览器窗口里反复改参数看效果。参数定稿之后再同步进 Swift 工程。
 
-{{< figure src="/images/xmas/04-prototype.png" caption="HTML 样机：调树形参数用的对照窗口" align="center" >}}
+{{< figure src="/images/xmas/04-prototype.webp" caption="HTML 样机：调树形参数用的对照窗口" >}}
 
 ### 第三步：先把帧率打满，再谈好看
 
@@ -74,7 +74,7 @@ M1 的目标不是「树能看」，是「两万粒子 60fps」。
 
 被指出最多的问题除了树底被裁，还有灯串太粗（像金色管道而不是细光点）、树顶尖段太空（星和第一层枝条之间断开）。后两个都是靠调参解决的：灯串的粗细从 0.014 降到 0.008，树尖加了一簇顶梢粒子。
 
-{{< figure src="/images/xmas/05-compare.png" caption="第一版与第三版的对比：灯串变细、树尖补齐、树底完整" align="center" >}}
+{{< figure src="/images/xmas/05-compare.webp" caption="第一版与第三版的对比：灯串变细、树尖补齐、树底完整" >}}
 
 ## 关键难点与解决
 
