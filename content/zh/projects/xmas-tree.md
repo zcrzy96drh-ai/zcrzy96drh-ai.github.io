@@ -15,6 +15,8 @@ ShowToc: true
 - 通知提醒
 - 无障碍：VoiceOver 合成朗读、减弱动态效果适配
 
+{{< figure src="/images/xmas/01-default.webp" caption="默认形态：距圣诞 6 天，已点亮 18 盏" >}}
+
 {{< figure src="/images/xmas/02-christmas.webp" caption="圣诞当天：粒子重组为 Merry Christmas" >}}
 
 {{< figure src="/images/xmas/03-settings.webp" caption="设置面板：音乐开关、通知开关、重看动画" >}}
