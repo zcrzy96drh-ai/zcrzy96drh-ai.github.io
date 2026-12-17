@@ -14,9 +14,9 @@ ShowToc: true
 - 教学教案：课时划分、时间轴、重难点
 - 导出 Word（13 张表 + 分节页眉 + 页码域）与 PDF
 
-{{< figure src="/images/saiyi/02-result.png" caption="生成结果：左栏三段结构，右栏规则解析卡" >}}
+{{< figure src="/images/saiyi/02-result.webp" caption="生成结果：左栏三段结构，右栏规则解析卡" >}}
 
-{{< figure src="/images/saiyi/03-export.png" caption="导出的 Word：13 张表、分节页眉、页码域" >}}
+{{< figure src="/images/saiyi/03-export.webp" caption="导出的 Word：13 张表、分节页眉、页码域" >}}
 
 ## 技术架构
 
@@ -166,7 +166,7 @@ const tail = buf.subarray(-1024).toString('latin1');  // 需含 '%%EOF'
 | 外部规则全链路 | 世界机器人大赛 / MakeX / VEX / CSP 等 | 8/8 |
 | 模块级自检 | 时限、预算、条款号、赛道、组别 | 26/26 |
 
-{{< figure src="/images/saiyi/04-acceptance.png" caption="验收清单：逐条执行，全部通过" >}}
+{{< figure src="/images/saiyi/04-acceptance.webp" caption="验收清单：逐条执行，全部通过" >}}
 
 部署是本地服务：双击 `启动.command`，或 `NODE_ENV=production npx tsx server/index.ts`，访问 `127.0.0.1:8787`。
 

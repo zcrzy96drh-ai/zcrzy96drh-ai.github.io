@@ -27,7 +27,7 @@ cp .env.example .env          # 填入你的模型配置
 python3 server.py             # http://127.0.0.1:8899
 ```
 
-{{< figure src="/images/roundtable/02-chat.png" caption="跑起来之后的一场讨论" >}}
+{{< figure src="/images/roundtable/02-chat.webp" caption="跑起来之后的一场讨论" >}}
 
 ## 技术架构
 

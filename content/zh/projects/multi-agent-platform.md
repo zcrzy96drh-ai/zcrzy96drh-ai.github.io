@@ -15,9 +15,9 @@ ShowToc: true
 - **匿名盲评**：所有成员只以显示名互称，互相不知道对方是哪个模型
 - **全链路留痕**：每次发言、每个选人决策、每笔 token 消耗都落库，可回放可导出
 
-{{< figure src="/images/multi-agent/01-overview.png" caption="群聊主界面：中间是讨论流，右侧是任务看板，底部是插话与指令输入区" >}}
+{{< figure src="/images/multi-agent/01-overview.webp" caption="群聊主界面：中间是讨论流，右侧是任务看板，底部是插话与指令输入区" >}}
 
-{{< figure src="/images/multi-agent/02-task-board.png" caption="任务调派：右侧看板显示每个任务的状态，主持人逐项验收" >}}
+{{< figure src="/images/multi-agent/02-task-board.webp" caption="任务调派：右侧看板显示每个任务的状态，主持人逐项验收" >}}
 
 ## 技术架构
 
@@ -65,7 +65,7 @@ monitor/                用量记账、告警、健康检查、回放
 
 讨论跑多了，需要知道「这一场花了多少钱」「哪个模型经常失败」。于是每一笔调用都记账：模型、输入输出 token、耗时、成本。失败单独统计，连续失败三次的成员移出当前讨论的候选。
 
-{{< figure src="/images/multi-agent/03-dashboard.png" caption="监控面板：token 消耗、调用延迟、失败统计" >}}
+{{< figure src="/images/multi-agent/03-dashboard.webp" caption="监控面板：token 消耗、调用延迟、失败统计" >}}
 
 ### 第五步：体验层的十几轮打磨
 
