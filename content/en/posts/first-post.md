@@ -1,10 +1,12 @@
 ---
 title: "Hello, World"
-description: "My first blog post"
+description: "The first post"
 date: 2026-07-31
 draft: false
 ---
 
-Welcome to my blog! 🎉
+Welcome to my blog.
 
-This is the first test post. I'll be sharing tech notes, project insights, and life reflections here. Stay tuned!
+This is a test post. Going forward, this is where I'll keep technical notes, project write-ups, and occasional thoughts.
+
+More to come.

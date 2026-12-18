@@ -57,7 +57,7 @@ tests/             测试
 所以全部删掉：
 
 ```bash
-# 主持人常写成「@🔥 星火」「@Kimi：」「@Kimi|任务-2」
+# .env 里只剩三样
 OPENAI_API_KEY=sk-...
 OPENAI_BASE_URL=https://your-provider.example.com/v1
 OPENAI_MODEL=your-model-name
@@ -84,7 +84,7 @@ OPENAI_MODEL=your-model-name
 第一版 README 是功能列表，读起来像宣传页。第二版改成具体场景：
 
 ```markdown
-# ——@ 后紧跟的图标 emoji / 空格 / 全角标点（均为非文字字符）剥离后再取
+# weidai-roundtable
 
 让几个大模型坐到同一张桌子旁，开一场有人主持的讨论。
 

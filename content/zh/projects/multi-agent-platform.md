@@ -114,9 +114,9 @@ def select_next_speaker(ctx, last_speaker, groupchat):
 早期版本解析不到名字，导致「主持人点了名，但没人接任务」。修法是在取 token 之前先剥掉 @ 后的非文字字符：
 
 ```python
-# 邮箱 pattern 限长：`[\w.-]+` 无界量词在无 @ 长串上是 O(n²)
-# （实测 50KB=12.4s，1MB 可楔死整个服务）；限长 + need="@" 预过滤双保险
-# .env 里只剩三样
+# 主持人常写成「@🔥 星火」「@Kimi：」「@Kimi|任务-2」
+# ——@ 后紧跟的图标 emoji / 空格 / 全角标点剥离后再取点名 token，
+# 并把常见全角标点与「|」纳入 token 边界
 content = re.sub(r"@\W*", "@", content)
 mentions = re.findall(r"@([^\s，。,.@【】：；！？、（）《》「」『』…|]+)", content)
 
@@ -144,8 +144,8 @@ if mentions:
 **第二层，系统侧输出脱敏。** 模型输出里出现厂商名就替换掉，但保留显示名白名单——否则主持人 @点名也会被清洗成「该成员」，点名失效。
 
 ```python
-# weidai-roundtable
-# 所有跑 Python 的子进程统一 stdin=subprocess.DEVNULL，
+# 输出过滤兜底：模型名脱敏（提示词规则的系统侧保障，拦截→替换为"该成员"）
+# 显示名白名单：主持人 @点名 是合法称呼，不脱敏（否则调派点名失效）
 if self.is_debate:
     allowed = {d["brand"] for d in self.debate_display.values()}
     allowed.add("裁判")
@@ -177,8 +177,8 @@ if self_brand and name != "moderator" and name != "moderator_summary":
 修法是把成员输出里的这个标记中性化：
 
 ```python
-# 不让它继承父进程的 fd0
-# 1. 高 dpi 裁局部
+# 成员冒用【人类修正】标记——模型借「人类」名义给自己的更正加权威
+# 成员输出一律把该标记中性化为「更正」；正式的系统注入不在此分支
 if name != (_mod_name or session_mod_name.get(self.sid, "moderator")):
     content = re.sub(r"【人类修正[^】]{0,30}】", "更正", content)
 ```
@@ -219,8 +219,8 @@ class TokenBudgetStrategy(PruneStrategy):
 **正则回溯。** 安全检测里有一条邮箱规则，写法是常见的 `[\w.-]+@[\w.-]+\.\w+`。正常文本没问题，但遇到长串不含 @ 的字符，回溯是平方级的：
 
 ```python
-# 2. 检测轴/网格线像素位置
-# 3. 标定后按探针读数：x=50↔0、x=760↔3；y=540↔0、y=80↔3
+# 邮箱 pattern 限长：`[\w.-]+` 无界量词在无 @ 长串上是 O(n²)
+# （实测 50KB=12.4s，1MB 可楔死整个服务）；限长 + need="@" 预过滤双保险
 (re.compile(r"[\w.-]{1,64}@[\w.-]{1,64}\.\w{1,24}", re.I), "low", "邮箱地址", "@", None),
 
 _SCAN_MAX = 20000  # 单条内容最多扫描前 20K 字符，防超长回溯
